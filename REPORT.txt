@@ -1,0 +1,14 @@
+Momentum is a multi-user task management web application developed with PHP 8+, MySQL and PDO.
+Users can register, log in and log out using PHP sessions.
+Passwords are stored as secure password hashes and verified with password_verify().
+Each task is linked to its owner through TASKS.userID.
+Task listing, editing, status updates, deletion and archiving are restricted to the authenticated owner.
+The application includes task CRUD, categories, priorities, statuses and tags.
+Tasks and tags have a many-to-many relationship through TASKS_TAGS.
+The dashboard provides task counters, deadlines, search, filtering and sorting.
+The analytics page provides status, priority, category and monthly productivity charts.
+The archive keeps tasks hidden from the active workspace without permanently deleting them; archived tasks can be restored or deleted.
+A read-only Sample User mode allows visitors to inspect seeded example tasks without registration.
+PDO prepared statements are used for database values.
+CSRF tokens protect state-changing forms and output is escaped against XSS.
+The project uses a simple PHP OOP and repository-based architecture without a PHP framework.

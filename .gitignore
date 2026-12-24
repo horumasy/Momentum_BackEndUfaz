@@ -1,0 +1,16 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+config/config.php
+
+# Logs and temporary files
+*.log
+/storage/*
+!/storage/.gitkeep
+
+# Dependencies and system files
+/vendor/
+/node_modules/
+.DS_Store
+Thumbs.db
